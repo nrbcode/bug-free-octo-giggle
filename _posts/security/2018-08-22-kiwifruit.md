@@ -1,7 +1,10 @@
 ---
+title: Start
 layout: post
-author: bill
+author: ted
 ---
+HTML within a markdown document will render correctly. Markdown within an HTML document will not be rendered.
+
 Kiwifruit (often abbreviated as kiwi), or _Chinese gooseberry_ is the
 edible berry of several species of woody vines in the genus Actinidia.
 
@@ -11,8 +14,15 @@ a large hen's egg (5–8 cm (2.0–3.1 in) in length and 4.5–5.5 cm
 and bright green or golden flesh with rows of tiny, black, edible
 seeds. The fruit has a soft texture, with a sweet and unique flavor.
 
-{% highlight ruby %}
-def foo
-  puts 'foo'
-end
-{% endhighlight %}
+author: {{ page.author }}
+
+The following is rendered html:
+<html>
+  <body>
+    <h1>{{ page.title }}</h1>
+    <p>{{ "Hello World!" | downcase }}</p>
+  </body>
+</html>
+
+Kiwifruit (often abbreviated as kiwi), or _Chinese gooseberry_ is the
+edible berry of several species of woody vines in the genus Actinidia.
