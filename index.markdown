@@ -8,6 +8,6 @@ This is the _default_ layout.
 
 Navigate to main sections above.
 
-See all posts at [Blog]({% link posts.markdown %})
+See all posts at [Blog]({% link blog.markdown %})
 
 See all tags at [Tags]({% post_url home/2018-08-21-tags %})

@@ -2,7 +2,7 @@
 title: Start
 layout: page
 author: ted
-categories: home start
+category: home
 ---
 HTML within a markdown document will render correctly. Markdown within an HTML document will not be rendered.
 
