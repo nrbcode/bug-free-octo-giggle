@@ -1,6 +1,6 @@
 ---
 title:  Welcome to Jekyll!
-layout: page
+layout: post
 date:   2026-11-07 16:51:04 +1000
 category: home
 ---
