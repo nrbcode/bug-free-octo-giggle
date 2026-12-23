@@ -25,8 +25,8 @@ email: your-email@example.com
 description: >- # this means to ignore newlines until "baseurl:"
   A place to collect and organise instructions used in software development.
   
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://github.com/nrbcode/bug-free-octo-giggle" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "" # the subpath of your site, e.g. /bug-free-octo-giggle
+url: "" # the base hostname & protocol for your site, e.g. https://github.com/nrbcode
 twitter_username: itsourplanetnow
 github_username:  nrbcode
 

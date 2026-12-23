@@ -11,7 +11,7 @@ permalink: /library
 
 # Applications
 - PWA
-- [Mongo DB]({% post_url 2026-12-16-mongo %})
+- [Mongo DB]({% post_url library/2026-12-16-mongo %})
 
 # Tools
 - PGP
