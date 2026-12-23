@@ -26,7 +26,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   A place to collect and organise instructions used in software development.
   
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://github.com/nrbcode/bug-free-octo-giggle" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: itsourplanetnow
 github_username:  nrbcode
 
