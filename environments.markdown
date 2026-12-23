@@ -1,12 +1,17 @@
 ---
 layout: default
-title: Terminal
+title: Environments
 subtitle: Command Line Interface
-permalink: /terminal
+permalink: /environments
 ---
 # Terminal
 - Windows cmd
 - [Git Bash]({% post_url 2026-12-12-git %})
 - Anaconda
+- Node.js
 
-[Languages]({% link language.markdown %})
+# Languages
+- Javascript
+- [Python]({% post_url 2026-12-16-python %})
+- C++
+- R

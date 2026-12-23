@@ -8,3 +8,7 @@ permalink: /library
 - Jekyll
 - Nextra
 - PWA
+
+### Tools
+- PGP
+- Putty

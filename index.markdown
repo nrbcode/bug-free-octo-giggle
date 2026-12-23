@@ -1,7 +1,11 @@
 ---
 # Feel free to add content and custom Front Matter to this file.
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
+layout: default
 ---
-This text is on index markdown page (Located in root directory.)
-This is the home layout.
+This text is on index markdown page (located in __/root__).
+This is the _default_ layout.
+
+Navigate to main sections above.
+
+See all posts at [Blog]({% link posts.markdown %})
