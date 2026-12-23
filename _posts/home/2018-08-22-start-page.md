@@ -26,3 +26,13 @@ The following is rendered html:
 
 Kiwifruit (often abbreviated as kiwi), or _Chinese gooseberry_ is the
 edible berry of several species of woody vines in the genus Actinidia.
+
+This is a nested list of tags updated at: {{ page.date | date_to_string }}
+{% for tag in site.tags %}
+  <h3>{{ tag[0] }}</h3>
+  <ul>
+    {% for post in tag[1] %}
+      <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+{% endfor %}
