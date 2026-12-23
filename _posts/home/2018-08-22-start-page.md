@@ -1,7 +1,8 @@
 ---
 title: Start
-layout: post
+layout: page
 author: ted
+categories: home start
 ---
 HTML within a markdown document will render correctly. Markdown within an HTML document will not be rendered.
 

@@ -1,14 +1,17 @@
 ---
 layout: default
 title: Environments
-subtitle: Command Line Interface
-permalink: /environments
+permalink: /environment
 ---
 # Terminal
 - Windows cmd
 - [Git Bash]({% post_url 2026-12-12-git %})
 - Anaconda
 - Node.js
+
+# REPL
+- [Jupyter]({% post_url 2026-12-17-jupyter %})
+- Idle
 
 # Languages
 - Javascript
