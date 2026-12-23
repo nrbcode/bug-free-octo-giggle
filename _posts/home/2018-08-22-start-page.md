@@ -2,6 +2,7 @@
 title: Start
 author: nathan
 layout: page
+date: 2026-11-07 16:51:04 +1000
 ---
 HTML within a markdown document will render correctly. Markdown within an HTML document will not be rendered.
 
@@ -15,7 +16,7 @@ and bright green or golden flesh with rows of tiny, black, edible
 seeds. The fruit has a soft texture, with a sweet and unique flavor.
 
 author: {{ page.author }}
-
+<p>{{ page.date | date_to_string }}<p>
 The following is rendered html:
 <html>
   <body>
@@ -23,9 +24,6 @@ The following is rendered html:
     <p>{{ "Hello World!" | downcase }}</p>
   </body>
 </html>
-
-Kiwifruit (often abbreviated as kiwi), or _Chinese gooseberry_ is the
-edible berry of several species of woody vines in the genus Actinidia.
 
 ## Tags
 This is a nested list of tags updated at: {{ page.date | date_to_string }}
