@@ -25,13 +25,13 @@ The following is rendered html:
   </body>
 </html>
 
-## Tags
+<h2>Tags</h2>
 This is a nested list of tags updated at: {{ page.date | date_to_string }}
 {% for tag in site.tags %}
   <h3>{{ tag[0] }}</h3>
   <ul>
     {% for post in tag[1] %}
-      <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+      <li><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
     {% endfor %}
   </ul>
 {% endfor %}

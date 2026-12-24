@@ -15,6 +15,6 @@ permalink: /environment
 
 # Languages
 - Javascript
-- [Python]({% post_url language/2026-12-16-python %})
+- [Python]({% post_url language/2026-12-10-python %})
 - C++
 - R

@@ -1,10 +1,10 @@
 ---
 # Feel free to add content and custom Front Matter to this file.
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+# This text is on index markdown page (located in /root).
 layout: default
 ---
-This text is on index markdown page (located in __/root__).
-This is the _default_ layout.
+This is an application programmer's pamphlet of instructions (APPI).
 
 Navigate to main sections above.
 
