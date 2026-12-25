@@ -11,9 +11,9 @@ permalink: /library
 
 # Applications
 - PWA
-- [Mongo DB]({% post_url library/2026-12-16-mongo %})
+- [Mongo]({% post_url library/2026-12-16-mongo %})
 - [Telegram]({% post_url library/2026-12-02-telegram %})
 
 # Tools
-- PGP
+- [PGP]({% post_url tool/2026-12-01-gpg %})
 - Putty

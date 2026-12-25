@@ -6,7 +6,7 @@ layout: default
 ---
 This is an application programmer's pamphlet of instructions (APPI).
 
-Navigate to main sections above.
+Navigate to main sections above. (See all categories at About.)
 
 See all posts at [Blog]({% link blog.markdown %})
 
